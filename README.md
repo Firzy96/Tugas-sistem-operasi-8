@@ -9,5 +9,5 @@ echo “Ini adalah start”
 echo “Ini adalah stop”   
 ;;   *)   
 echo $”Usage:$0 {start|stop|restart|reload|status}” 
- ;; esac return 
-
+ ;; esac return
+ <img width="1920" height="1080" alt="Screenshot (146)" src="https://github.com/user-attachments/assets/29cd00ff-4534-4cf7-8bc2-8cdc8422de00" />
